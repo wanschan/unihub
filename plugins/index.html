@@ -111,7 +111,8 @@
     map:'<path d="M9 4 3.5 6.2v13.3L9 17.3l6 2.2 5.5-2.2V4L15 6.2 9 4Z"/><path d="M9 4v13.3M15 6.2v13.3"/>',
     package:'<path d="M4 8.2 12 4l8 4.2v7.6L12 20l-8-4.2V8.2Z"/><path d="M4 8.2 12 12.5l8-4.3M12 12.5V20"/>',
     flask:'<path d="M9 3h6M10 3v6.2L5.3 18a2 2 0 0 0 1.7 3h10a2 2 0 0 0 1.7-3L14 9.2V3"/><path d="M7.5 15h9"/>',
-    course:'<path d="M4 5.5h6a3 3 0 0 1 3 3V20a3 3 0 0 0-3-3H4V5.5Z"/><path d="M20 5.5h-4a3 3 0 0 0-3 3V20a3 3 0 0 1 3-3h4V5.5Z"/>'
+    course:'<path d="M4 5.5h6a3 3 0 0 1 3 3V20a3 3 0 0 0-3-3H4V5.5Z"/><path d="M20 5.5h-4a3 3 0 0 0-3 3V20a3 3 0 0 1 3-3h4V5.5Z"/>',
+    grade:'<circle cx="12" cy="9" r="6"/><path d="m8.6 14-1.2 6 4.6-2.6L16.6 20l-1.2-6"/><path d="m9.5 9 1.8 1.9L15 7.2"/>'
   };
   function icon(key){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="23" height="23">'+(ICONS[key]||ICONS.package)+'</svg>'}
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
