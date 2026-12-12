@@ -5,32 +5,6 @@
   "note": "插件入口放在网页上；改这里的 version 后客户端会自动重新下载，无需更新 APK。带 launch 的插件是「网页启动器」：入口与说明从网页拉取，功能调本机原生模块。",
   "plugins": [
     {
-      "id": "notes",
-      "name": "随手笔记",
-      "dev": "UniHub 官方",
-      "cat": "实用工具",
-      "icon": "package",
-      "tone": "accent",
-      "version": 2,
-      "date": "2026-12-10",
-      "tags": ["离线可用", "本地保存", "网页插件"],
-      "desc": "随手记点事，本地保存。这是一个完全放在网页上的插件，改网页即改功能，不用重装 App。",
-      "entry": "p/notes/index.html"
-    },
-    {
-      "id": "countdown",
-      "name": "考试倒计时",
-      "dev": "UniHub 官方",
-      "cat": "校园生活",
-      "icon": "flask",
-      "tone": "ink",
-      "version": 1,
-      "date": "2026-12-10",
-      "tags": ["倒计时", "本地保存", "网页插件"],
-      "desc": "设一个考试日期，天天看着它逼近。内容同样放在网页上，随时可改。",
-      "entry": "p/countdown/index.html"
-    },
-    {
       "id": "lock",
       "name": "智能门锁",
       "dev": "UniHub 官方",
