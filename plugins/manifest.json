@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "UniHub 插件仓库",
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "note": "插件入口放在网页上；改这里的 version 后客户端会自动重新下载，无需更新 APK。带 launch 的插件是「网页启动器」：入口与说明从网页拉取，功能调本机原生模块。",
   "plugins": [
     {
@@ -91,27 +91,6 @@
       "tips": [
         "需要登录淘宝账号",
         "装了菜鸟 App 可直接拉起"
-      ]
-    },
-    {
-      "id": "timetable",
-      "name": "课程表 Pro",
-      "dev": "UniHub 官方",
-      "cat": "校园生活",
-      "icon": "course",
-      "tone": "clay",
-      "version": 1,
-      "date": "2026-12-10",
-      "tags": [
-        "教务同步",
-        "网页启动器"
-      ],
-      "desc": "同步教务课表的入口。网页负责分发，登录后抓课表仍在本机内置浏览器里完成。",
-      "entry": "p/timetable/index.html",
-      "launch": "timetable",
-      "tips": [
-        "需先登录教务系统",
-        "抓表解析在本机完成"
       ]
     },
     {
