@@ -160,6 +160,29 @@
         "推送通知需授权",
         "免打扰开关需系统授权"
       ]
+    },
+    {
+      "id": "virtuallocation",
+      "name": "虚拟定位",
+      "dev": "UniHub 官方",
+      "cat": "实用工具",
+      "icon": "geo",
+      "tone": "accent",
+      "version": 1,
+      "date": "2026-12-16",
+      "tags": [
+        "模拟位置",
+        "虚拟定位",
+        "网页启动器"
+      ],
+      "desc": "用系统自带的「模拟位置」API 伪造 GPS 坐标：填经纬度一键定位，内置黄骅校区 / 北京 / 上海等常用位置，数据只存本机。无需 root、无需注入。",
+      "entry": "p/virtuallocation/index.html",
+      "launch": "virtuallocation",
+      "tips": [
+        "首次使用前，到「设置 → 开发者选项 → 选择模拟位置信息应用」里选 UniHub",
+        "纯系统 API，无需 root",
+        "其他 App 读到的定位即为这里设定的坐标"
+      ]
     }
   ]
 }
